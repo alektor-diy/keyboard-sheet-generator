@@ -16,6 +16,7 @@
 .sheet-card .exhibitor-label{position:relative;top:-2px;font-size:6pt}
 .sheet-card .exhibitor-value{position:relative;top:-4px}
 .sheet-card .meta-label,.sheet-card .permission-label{font-size:6pt}
+.sheet-card .exhibitor-label,.sheet-card .meta-label,.sheet-card .permission-label{color:#666666}
 .sheet-card .meta-value,.sheet-card .permission{font-size:9pt}
 .sheet-card .meta-value{position:relative;top:-4px}
 .sheet-card .permission-mark{color:#000}
