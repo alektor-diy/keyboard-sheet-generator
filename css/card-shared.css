@@ -18,6 +18,7 @@
 .sheet-card .meta-label,.sheet-card .permission-label{font-size:6pt}
 .sheet-card .meta-value,.sheet-card .permission{font-size:9pt}
 .sheet-card .meta-value{position:relative;top:-4px}
+.sheet-card .permission-mark{color:#000}
 .sheet-card .sheet-description{font-size:9pt;line-height:1.45;padding:2.5% 0 4.5%}
 .preview-stage{width:min(100%,760px);margin:0 auto;aspect-ratio:279/192;overflow:hidden}
 .preview-frame{width:calc((297mm - 2 * 7mm - 4mm) / 2);height:calc((210mm - 2 * 7mm - 4mm) / 2);transform:scale(var(--preview-scale,1));transform-origin:top left}
